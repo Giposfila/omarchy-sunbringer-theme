@@ -1,0 +1,40 @@
+# Sunbringer — black surfaces, cobalt light, icy text.
+# Omarchy generates application themes from this palette.
+mode = "dark"
+
+accent = "#4584ff"
+selection = "#173564"
+selection_background = "#173564"
+selection_foreground = "#eef4ff"
+muted = "#465570"
+
+background = "#080b12"
+dark_background = "#05070c"
+darker_background = "#020409"
+lighter_background = "#111b2e"
+
+foreground = "#dce6f5"
+dark_foreground = "#8293b0"
+light_foreground = "#becde3"
+bright_foreground = "#f4f8ff"
+
+# Blue stays readable in terminal output; cyan echoes the wallpaper highlights.
+red = "#f0788c"
+yellow = "#e4c27a"
+orange = "#e9a174"
+green = "#80c9ad"
+cyan = "#70c7ef"
+blue = "#4584ff"
+magenta = "#a598ec"
+brown = "#947764"
+
+bright_red = "#ff9aaa"
+bright_yellow = "#f5d998"
+bright_green = "#a1e3c8"
+bright_cyan = "#9bdfff"
+bright_blue = "#80acff"
+bright_magenta = "#c4b8ff"
+
+# Shared by window borders and the generated shell surface borders.
+hyprland_active_border = "#4584ff #244bd6 45deg"
+hyprland_inactive_border = "#202d45"
