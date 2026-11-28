@@ -4,9 +4,19 @@ A black-and-blue Omarchy theme made for the two included wallpapers. Near-black
 surfaces, cobalt borders, icy white text, and a deep blue selection color.
 Terminal errors, warnings, and successes retain distinct colors.
 
-![Blue banner wallpaper](backgrounds/01-blue-banner.jpg)
+![Sunbringer desktop preview](sunbringer.webp)
 
-![Blue portrait wallpaper](backgrounds/02-blue-portrait.jpg)
+The screenshot shows Sunbringer in a real desktop session. The custom Fastfetch
+layout and logo, window arrangement, and transparency settings are personal
+desktop customizations and are not installed by this theme.
+
+## Install
+
+```bash
+omarchy theme install https://github.com/Giposfila/omarchy-sunbringer-theme.git
+```
+
+Omarchy installs and applies the theme as `sunbringer`.
 
 ## Install locally
 
@@ -24,12 +34,6 @@ apply `omarchy theme set sunbringer` again. Cycle the included wallpapers with:
 ```bash
 omarchy theme bg next
 ```
-
-## Install from a hosted repository
-
-Publish this repository under the name `omarchy-sunbringer-theme`, then run
-`omarchy theme install` with its Git clone URL. Omarchy derives the theme name
-`sunbringer` from that repository name and applies it after cloning.
 
 ## Theme format
 
@@ -51,7 +55,13 @@ No application scripts or template overrides are needed.
 The layout follows the installed Omarchy theming guide and stock themes in
 `/usr/share/omarchy/themes/`. The palette was checked using Omarchy's actual
 template generator in a temporary home directory, without applying the theme
-to the running desktop.
+to the running desktop during validation.
+
+## Wallpapers
+
+![Blue banner wallpaper](backgrounds/01-blue-banner.jpg)
+
+![Blue portrait wallpaper](backgrounds/02-blue-portrait.jpg)
 
 ## Wallpaper credits
 
