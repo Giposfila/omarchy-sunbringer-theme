@@ -6,9 +6,9 @@ Terminal errors, warnings, and successes retain distinct colors.
 
 ![Sunbringer desktop preview](sunbringer.webp)
 
-The screenshot shows Sunbringer in a real desktop session. The custom Fastfetch
-layout and logo, window arrangement, and transparency settings are personal
-desktop customizations and are not installed by this theme.
+The screenshot shows Sunbringer in a real desktop session with Neovim, btop,
+a terminal, and the file manager. Window arrangement and transparency settings
+are personal desktop customizations and are not installed by this theme.
 
 ## Install
 
